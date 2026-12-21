@@ -106,6 +106,7 @@ brew bundle --file=macos/Brewfile
 | [zoxide](https://github.com/ajeetdsouza/zoxide) | cd | `z` | Learns your frequent directories |
 | [broot](https://github.com/Canop/broot) | tree/ls | `br` | Interactive tree navigation |
 | [ast-grep](https://github.com/ast-grep/ast-grep) | grep | `ast-grep` | Search code by AST structure |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | - | - |
 
 ### File Viewing & Diffing
 
